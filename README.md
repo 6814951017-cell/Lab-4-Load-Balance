@@ -1,4 +1,4 @@
-﻿# -Load-Balancer
+﻿# Lab-4-Load-Balance
 # ระบบตรวจสอบสถานะเซิร์ฟเวอร์ (Server Status Monitor)
 
 ระบบสำหรับตรวจสอบสถานะการเชื่อมต่อของเซิร์ฟเวอร์แบบ Real-time
